@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Vũ Tuấn Đạt
+- Mã học viên: 2A202603744
+- Lớp: AI20K K5 · Track 1
+- Sản phẩm AI: Trợ lý AI đọc tin nhắn Zalo đặt vé của khách Nhà xe Đồng Hành (tên giả), điền sẵn phiếu 8 trường và câu trả lời để nhân viên tổng đài xác nhận; tiếp nối bài đánh giá ở [Lab 21](https://github.com/datkunal/K5-Track1-Day21-2A202603744-VuTuanDat).
 
 | Nhiệm vụ | File |
 |---|---|
